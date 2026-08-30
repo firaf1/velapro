@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!--AdMob or Ad Manager App ID-->
+    <string name="admob_app_id">ca-app-pub-6980447166366068~6765362044</string>
+
+    <!--AppLovin SDK Key-->
+    <string name="applovin_sdk_key">x5ImfykxaMWsntpF6fy4iDgM8EkXXXXXXXXXXX</string>
+
+</resources>
