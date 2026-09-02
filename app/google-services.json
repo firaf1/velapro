@@ -1,37 +1,102 @@
 {
   "project_info": {
-    "project_number": "299397051411",
-    "firebase_url": "https://solodroid-project-aac2b.firebaseio.com",
-    "project_id": "solodroid-project-aac2b",
-    "storage_bucket": "solodroid-project-aac2b.appspot.com"
+    "project_number": "514473148629",
+    "project_id": "firaftech",
+    "storage_bucket": "firaftech.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:299397051411:android:ba408989b104c547",
+        "mobilesdk_app_id": "1:514473148629:android:155777b911eae8deb0225c",
         "android_client_info": {
-          "package_name": "com.app.androidvelapro"
+          "package_name": "com.app.androiddoxapro"
         }
       },
-      "oauth_client": [
-        {
-          "client_id": "299397051411-4iikf0f6h8b7545m5kgcomf9lpkme1f6.apps.googleusercontent.com",
-          "client_type": 3
-        }
-      ],
+      "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyBZRevVjnN6SzBrlV1HGWSg0g31wwDEwM"
+          "current_key": "AIzaSyCWGVrygxDfEngfNm4yCdPKE6x2ZtQwVzc"
         }
       ],
       "services": {
         "appinvite_service": {
-          "other_platform_oauth_client": [
-            {
-              "client_id": "299397051411-4iikf0f6h8b7545m5kgcomf9lpkme1f6.apps.googleusercontent.com",
-              "client_type": 3
-            }
-          ]
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:514473148629:android:b4f80d89d4997331b0225c",
+        "android_client_info": {
+          "package_name": "com.app.androidsolanlab"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCWGVrygxDfEngfNm4yCdPKE6x2ZtQwVzc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:514473148629:android:e1027d1570b3c955b0225c",
+        "android_client_info": {
+          "package_name": "com.app.androidsonatech"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCWGVrygxDfEngfNm4yCdPKE6x2ZtQwVzc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:514473148629:android:6d1256db178ce619b0225c",
+        "android_client_info": {
+          "package_name": "com.app.androidvelapro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCWGVrygxDfEngfNm4yCdPKE6x2ZtQwVzc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:514473148629:android:4dcf988d653b6e49b0225c",
+        "android_client_info": {
+          "package_name": "com.app.androidvelopro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCWGVrygxDfEngfNm4yCdPKE6x2ZtQwVzc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
         }
       }
     }
